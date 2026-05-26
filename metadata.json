@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: AI Reel Studio",
+  "description": "Create viral AI videos with Urdu/English voiceovers, auto-captions, and 4K templates in a premium futuristic mobile studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
